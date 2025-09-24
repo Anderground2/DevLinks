@@ -140,7 +140,7 @@ export default function Admin() {
         {nameInput !== "" && (
           <div className="flex items-center justify-start flex-col mb-7 p-1 border-gray-100/25 border rounded-md">
             <label className="text-white font-medium mt-2 mb-2">
-              Veja como est  ficando:
+              Veja como está ficando:
             </label>
             <article
               className="w-11/12 max-w-lg flex flex-col items-center justify-between bg-zinc-900 rounded px-1 py-3"
@@ -161,7 +161,7 @@ export default function Admin() {
           type="submit"
           className="mb-7 bg-blue-600 h-9 rounded-md text-white font-medium gap-4 flex justify-center items-center cursor-pointer"
         >
-          cadastrar links
+          Cadastrar links
         </button>
       </form>
 
